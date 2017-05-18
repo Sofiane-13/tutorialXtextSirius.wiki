@@ -17,7 +17,8 @@ le langage ECORE est un  langage de métamodélisation qui repose sur des notion
 l’exemple qui illustre se tutoriel est un site web (exemple de base) .
 
 # Création d’un fichier Ecore :
-    Tout d’abord commencez par créer un nouveau projet EMF vide (File → new→ other → EMF → Empty Emf Project ) , puis dotez le d’une nature Xtext (Clic droit sur le projet→  Configure →  Add Xtext Nature/Convert to Xtext Project).
+
+Tout d’abord commencez par créer un nouveau projet EMF vide (File → new→ other → EMF → Empty Emf Project ) , puis dotez le d’une nature Xtext (Clic droit sur le projet→  Configure →  Add Xtext Nature/Convert to Xtext Project).
 
     Dans le dossier model, créez un fichier Ecore (New→ Other→ EMF→ Ecore model), nommé Wdl.ecore. 
    N'oubliez surtout pas de renseigner les propriétés de votre langage, du genre name:website, nsPrefix:website et nsUri:http://WDL/1.0. Désormais, cet URI servira d'identifiant unique à chaque version de votre langage à travers la plateforme EMF.
