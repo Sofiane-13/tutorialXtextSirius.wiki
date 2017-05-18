@@ -1,5 +1,6 @@
 # Pourquoi Sirius ?
-       La création d'éditeurs graphiques (éditeurs UML, représentation de processus, éditeurs de concepts métier, etc.) est difficile à intégrer dans un cycle itératif court avec le client, car coûteuse en temps et nécessitant souvent l'apprentissage de technologies ou frameworks complexes. 
+
+La création d'éditeurs graphiques (éditeurs UML, représentation de processus, éditeurs de concepts métier, etc.) est difficile à intégrer dans un cycle itératif court avec le client, car coûteuse en temps et nécessitant souvent l'apprentissage de technologies ou frameworks complexes. 
        Le projet Eclipse Sirius se propose de faciliter la création d'éditeurs en se basant sur la représentation d'un DSL au sein d'un modèle EMF (Eclipse Modeling Framework).
      Sirius est un projet Open Source de la Fondation Eclipse. Cette technologie permet de concevoir un atelier de modélisation graphique sur-mesure en s'appuyant sur les technologies Eclipse Modeling, en particulier EMF et GMF.
     L'atelier de modélisation créé est composé d'un ensemble d'éditeurs Eclipse (diagrammes, tables et arbres) qui permettent aux utilisateurs de créer, éditer et visualiser des modèles EMF.[source wikipedia ]
@@ -126,3 +127,32 @@ Enfin de processus vous trouverez un fichier avec l’extension ‘.odesign’ d
 
 La première  étape  est de    créer une ‘Viewpoint’, avec   un    clic    droit sur l'élément « Projet », créez un viewpoint.Comme son nom l'indique, un viewpoint sert à définir une manière de représenter un modèle.
 
+[[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/image19.png|alt=octocat]]
+
+Dans les propriétés, vous donnez un Id et un label , et  Dans le champ ‘Model File Extension’,  mettez l'extension des fichiers de modèle que vous voulez associer à votre viewpoint.
+Vous devez ensuite associer une représentation à votre Viewpoint afin d'indiquer à Sirius quel type d'éditeur vous voulez créer. Il faut noter qu’il existe plusieurs types d’éditeur : des éditeurs sous forme d'arbre, de tableau, de diagramme ou encore de diagramme de séquence.
+Pour se faire, clic droit sur ‘viewpoint’, puis choisissez (New Representation → Diagram Description ), et dans les propriétés , renseignez un Id , un label et l'objet de base représenté par le diagramme dans le champ ‘Domain class’.
+
+# Étape 4: Visualisation en temps réel 
+
+# Spécification des éléments et la création de la palette .
+# Spécification des éléments :
+ Cette section décrit comment spécifier les éléments graphiques qui devraient apparaître sur votre diagramme et comment les organiser.
+ Notez que tous les éléments graphiques et les outils sur un diagramme de Sirius font partie d'une couche, chaque diagramme doit avoir une couche par défaut , cette couche  par défaut est créée lors de la création du diagramme. Lorsqu'une couche est activée, tous les éléments graphiques et outils qu'il définit sont également activés. 
+Pour plus de détails :
+https://www.eclipse.org/sirius/doc/specifier/diagrams/Diagrams.html#layers_graphical_elements
+# Les noeuds & les conteneurs:
+Les diagrammes de Sirius peuvent contenir plusieurs types d'éléments graphiques, qui sont décrits dans les éléments de la couche . les plus utilisées sont: les noeuds et les conteneurs .
+Mais avant de choisir une représentation aux éléments, vous devez d’abord spécifier un “Layer” .
+Le “Layer” permettra à l'utilisateur d'afficher ou non certains éléments à la volée grâce au bouton idoine dans la barre d'outils de l'éditeur généré.
+
+
+
+[[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/image20.png|alt=octocat]]
+
+Pour le créer , sélectionnez votre diagramme ,:
+
+
+Nœuds pour les éléments qui ne peuvent contenir d'autres éléments.
+
+Contenants pour éléments pouvant contenir d'autres éléments, y compris d'autres conteneurs.
