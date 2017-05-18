@@ -11,3 +11,5 @@
 
 
 [[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/DSl.PNG|alt=octocat]]
+
+ De même, la notation du DSL peut être graphique ou textuelle sous Xtext.
