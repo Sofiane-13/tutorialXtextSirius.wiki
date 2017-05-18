@@ -20,19 +20,19 @@ l’exemple qui illustre se tutoriel est un site web (exemple de base) .
 
 Tout d’abord commencez par créer un nouveau projet EMF vide (File → new→ other → EMF → Empty Emf Project ) , puis dotez le d’une nature Xtext (Clic droit sur le projet→  Configure →  Add Xtext Nature/Convert to Xtext Project).
 
-    Dans le dossier model, créez un fichier Ecore (New→ Other→ EMF→ Ecore model), nommé Wdl.ecore. 
-   N'oubliez surtout pas de renseigner les propriétés de votre langage, du genre name:website, nsPrefix:website et nsUri:http://WDL/1.0. Désormais, cet URI servira d'identifiant unique à chaque version de votre langage à travers la plateforme EMF.
+Dans le dossier model, créez un fichier Ecore (New→ Other→ EMF→ Ecore model), nommé Wdl.ecore. 
+N'oubliez surtout pas de renseigner les propriétés de votre langage, du genre name:website, nsPrefix:website et nsUri:http://WDL/1.0. Désormais, cet URI servira d'identifiant unique à chaque version de votre langage à travers la plateforme EMF.
 [[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/image9.png|alt=octocat]]
 
 A partir de là, vous avez le choix entre une édition graphique de votre fichier Ecore, ou bien une édition textuelle. 
 # Métamodélisation  Via éditeur graphique :
-   Lancez l'éditeur graphique de diagramme Ecore (clic droit sur le fichier →  Initialize Ecore Diagram). 
+Lancez l'éditeur graphique de diagramme Ecore (clic droit sur le fichier →  Initialize Ecore Diagram). 
 
-  Vous choisissez une représentation, dans notre cas nous avons choisi  Design (Entities).
+Vous choisissez une représentation, dans notre cas nous avons choisi  Design (Entities).
 
 [[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/image10.png|alt=octocat]]
 
- Ensuite vous devez spécifier la racine website :
+Ensuite vous devez spécifier la racine website :
 
 [[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/image11.png|alt=octocat]]
 
@@ -49,10 +49,13 @@ Une fois l’installation est terminé , vous pouvez éditer votre fichier de ma
 
 
 # MétaModélisation graphique ou textuelle ?
- Chacunes des deux types de MétaModélisation présentés possèdent ses avantages et inconvénients. 
-   L'avantage majeur  de la  vue textuelle est de pouvoir exprimer des contraintes OCL directement au niveau du métamodèle.
-   Comme compromis , vous pouvez prendre  le meilleur des deux mondes : commencez le travail avec l'éditeur graphique puis attaquez les finitions avec l'éditeur textuel. Veillez juste à ne pas être contradictoire entre ces deux points de vues sur le même fichier Ecore.
+Chacunes des deux types de MétaModélisation présentés possèdent ses avantages et inconvénients. 
+L'avantage majeur  de la  vue textuelle est de pouvoir exprimer des contraintes OCL directement au niveau du métamodèle.
+
+Comme compromis , vous pouvez prendre  le meilleur des deux mondes : commencez le travail avec l'éditeur graphique puis attaquez les finitions avec l'éditeur textuel. Veillez juste à ne pas être contradictoire entre ces deux points de vues sur le même fichier Ecore.
+
 # Génération du modèle
+
 Dans cette étapes, vous allez créer un fichier avec l’extension « .genmodel » ,à partir de l'assistant « EMF Generator Model » pour notre fichier « Wdl.ecore » .
 Sur la deuxième page « Select Model importer », sélectionnez « Ecore model » ,puis sur la page suivante, sélectionnez votre modèle « .ecore » .
 
@@ -66,24 +69,28 @@ Une fois le fichier est généré , vous pouvez obtenir les  trois plugins, « w
 « website.edit » et « website.editor ».
 Maintenant tout est près pour créer votre éditeur graphique avec sirius , cette étapes sera détaillé après avoir parler de la deuxième méthode.
 # Méthode 2 Génération du modèle à partir d’une syntaxe concrète.
-    La deuxième méthode consiste à utiliser des outils basé sur les méta modèles  comme Xtext et GMF pour la création d’une syntaxe concrète et générer le modèle.
-  Dans le monde actuelle, l’outil Xtext est le framework le plus utilisé pour le développement de langages de programmation et de DSL (Domain-Specific programming Language), surtout quand il s’agit de décrire et d’éditer des détails . 
-   Dans le tutoriel précédent ‘ Définir une grammaire DSL avec xtext ‘  nous avons déjà présenté les étapes à suivre pour la création d’un projet Xtext .
-   Après avoir créé votre projet xtext vous aurez qu’à définir votre grammaire Xtext.
-   Dès que vous terminez cette étapes , vous pouvez générer l’infrastructure associée à la grammaire.
+La deuxième méthode consiste à utiliser des outils basé sur les méta modèles  comme Xtext et GMF pour la création d’une syntaxe concrète et générer le modèle.
+Dans le monde actuelle, l’outil Xtext est le framework le plus utilisé pour le développement de langages de programmation et de DSL (Domain-Specific programming Language), surtout quand il s’agit de décrire et d’éditer des détails . 
+Dans le tutoriel précédent ‘ Définir une grammaire DSL avec xtext ‘  nous avons déjà présenté les étapes à suivre pour la création d’un projet Xtext .
+Après avoir créé votre projet xtext vous aurez qu’à définir votre grammaire Xtext.
+Dès que vous terminez cette étapes , vous pouvez générer l’infrastructure associée à la grammaire.
 
 # Génération de l’infrastructure associée à la grammaire .
+
 Fichier “.mwe2” 
-            Le fichier   « GenerateWdl.mwe2 »   situé   dans   le même dossier que le fichier 
+
+Le fichier   « GenerateWdl.mwe2 »   situé   dans   le même dossier que le fichier 
 « Wdl.Xtext » définit la liste des fragments qui vont être utilisés par Xtext pour la génération de l'éditeur. Pour plus de détails vous pouvez consulter le lien suivant : https://eclipse.org/Xtext/documentation/306_mwe2.html .
+
 #Génération du modèle
+
 La génération de votre grammaire peut se faire de deux façons différentes:
 Soit par clic droit sur le fichier Xtext →  « Run As → Generate Xtext Artifacts »
 Soit par clic droit sur le fichier MWE2→  « Run As →  MWE2 Workflow »
 Cette action va lancer la génération de tous les éléments nécessaires à votre éditeur.
 
 
- La première fois que vous  lancez la génération, le message suivant apparaît dans la console Eclipse :
+La première fois que vous  lancez la génération, le message suivant apparaît dans la console Eclipse :
 *ATTENTION* It is recommended to use the ANTLR 3 parser generator (BSD licence - http://www.antlr.org/license.html). Do you agree to download it (size 1MB) from 'http://download.itemis.com/antlr-generator-3.2.0.jar'? (type 'y' or 'n' and hit enter)
 
 Il vous suffit de répondre par ‘y’ et le processus de génération continue.
