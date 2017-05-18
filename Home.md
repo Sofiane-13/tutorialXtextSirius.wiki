@@ -10,6 +10,6 @@
   Tout d’abord, la définition du DSL peut être envisagée de différentes manières. 
 
 
-[[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/DSl.PNG|alt=octocat]]
+[[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/DSL.png|alt=octocat]]
 
  De même, la notation du DSL peut être graphique ou textuelle sous Xtext.
