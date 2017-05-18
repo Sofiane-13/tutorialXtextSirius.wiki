@@ -13,3 +13,23 @@
 [[https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/DSL.png|alt=octocat]]
 
  De même, la notation du DSL peut être graphique ou textuelle sous Xtext.
+
+[[ https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/image1.png|alt=octocat]]
+[[ https://github.com/Sofiane-13/tutorialXtextSirius/blob/master/image/image2.png?raw=true|alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
+[[ |alt=octocat]]
